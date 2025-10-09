@@ -6,8 +6,11 @@
 
 ## 其他教程/文章
 [🚀 保姆级教程 | 从0到1搭建AI提示词网站（Go+Vue+Claude全流程）](https://egtmutdg24.feishu.cn/docx/OlzFdN9NWoskXGxJn0rcTMwFnEd?from=from_copylink)
+
 [Claude Code+宝塔面板：Nodejs/Next.js 网站上线部署的喂饭级教程，前端后端分分钟搞定！](https://mp.weixin.qq.com/s/Rth5GhqlffSzaz2WnvQfhQ)
+
 [Claude Code+宝塔面板：网站上线部署的喂饭级教程，前端后端分分钟搞定！](https://mp.weixin.qq.com/s/iFLmoLe_cr0xPaIcXGZvSw)
+
 [Claude 和 Cursor 的最佳拍档！宝塔面板 1 小时成功上线（前端篇）](https://mp.weixin.qq.com/s/RiZziuB_xrLwmpTWmxgIug)
 
 [3个月变永久！claude code给我写了一套脚本，帮我把网站HTTPS成本降为0](https://mp.weixin.qq.com/s/Yvp7UTLM4w75ILE-yAwIgA)
